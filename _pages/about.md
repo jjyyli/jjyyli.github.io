@@ -9,7 +9,7 @@ redirect_from:
 
 <div class="about-intro" markdown="1">
 
-I am an Assistant Professor in the Department of Statistics and Data Science at Fudan University.
+I am an Assistant Professor in the Department of Statistics and Data Science at Fudan University. I was selected as a national-level excellent young scholar (Overseas) in China.
 
 Before joining Fudan, I was a Postdoctoral Research Fellow in the Department of Statistics at the University of Michigan, Ann Arbor, working with [Prof. Yang Chen](https://yangchenfunstatistics.github.io/yangchen.github.io/). Prior to joining Michigan, I worked with [Prof. Michael K. Ng](https://sites.google.com/view/michael-ng-math/home) in the Department of Mathematics at the University of Hong Kong.
 
